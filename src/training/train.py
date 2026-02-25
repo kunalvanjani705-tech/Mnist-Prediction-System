@@ -17,8 +17,7 @@ def train():
     )
 
     os.makedirs("models", exist_ok=True)
-    model.save("models/mnist_model.h5")
-
+    model.save("models/mnist_model")
     print("Model saved successfully!")
 
 if __name__ == "__main__":
